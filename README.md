@@ -96,7 +96,9 @@ Currently exploring advanced applications of AI security, LLM guardrails, and pr
 
 ---
 
-## `ls ./featured-projects` — Featured Projects
+<h2 align="center">
+  <img src="https://img.shields.io/badge/03-Featured_Projects-00FF9C?style=for-the-badge&labelColor=050505"/>
+</h2>
 
 <div align="center">
 
